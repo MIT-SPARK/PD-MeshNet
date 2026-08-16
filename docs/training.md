@@ -39,7 +39,7 @@ The structure of a folder created to store all the data from a training job is t
 The easiest way to resume a training job is to pass the argument `training_job_name` to a `BaseTrainingJob` and run `train()` on it, as done in the example below:
 ```python
 import os
-
+#
 from pd_mesh_net.utils import BaseTrainingJob
 
 TRAINING_PARAMS = {
